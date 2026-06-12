@@ -1,5 +1,5 @@
 class UsersController < ApplicationController
-  def show
-    @users = "You've done it!"
+  def index
+    @users = User.all
   end
 end
